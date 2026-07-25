@@ -4,10 +4,10 @@
   .skip-link,
   nav.toc,
   search.filter-bar,
+  .search-inline,
   dialog,
   button,
-  .manpage-head,
-  .manpage-foot {
+  footer.site-foot {
     display: none !important;
   }
 
@@ -29,7 +29,7 @@
     display: block !important;
   }
 
-  details.project summary::before {
+  details.project .proj-left::before {
     display: none;
   }
 

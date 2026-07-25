@@ -1,40 +1,20 @@
 /* ── layout.css ── page grid, header/footer, nav, sections, headings ── */
 
-/* manpage head / foot */
-.manpage-head,
-.manpage-foot {
-  display: flex;
-  justify-content: space-between;
-  gap: 1rem;
-  font-family: var(--mono);
-  font-size: 0.75rem;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  color: var(--muted);
-  padding: 0.9rem 1.25rem;
-  border-bottom: 1px solid var(--line);
-  flex-wrap: wrap;
-}
-
-.manpage-foot {
-  border-bottom: none;
-  border-top: 1px solid var(--line);
-  margin-top: 3rem;
-}
-
 /* page grid */
 .page {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 2rem;
+  gap: 1.5rem;
   max-width: 920px;
   margin: 0 auto;
-  padding: 2rem 1.25rem 1rem;
+  padding: 2.25rem 1.25rem 1rem;
+  width: 100%;
 }
 
 @media (min-width: 900px) {
   .page {
     grid-template-columns: 200px minmax(0, 680px);
+    gap: 2rem;
     align-items: start;
   }
 }
@@ -75,10 +55,27 @@ nav.toc a:hover {
   text-decoration: underline;
 }
 
-/* sections */
 section {
   scroll-margin-top: 1.5rem;
-  margin-bottom: 2.75rem;
+  margin-bottom: 2.5rem;
+  min-width: 0;
+}
+
+.section-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid var(--line);
+  margin: 0 0 0.9rem;
+}
+
+.section-head h2 {
+  margin: 0;
+  padding: 0;
+  border: none;
+  flex-shrink: 0;
 }
 
 h2 {
@@ -92,8 +89,134 @@ h2 {
   border-bottom: 1px solid var(--line);
 }
 
-p.cmd {
+/* --- synopsis, as a clean flag/value grid instead of one wrapped line --- */
+dl.synopsis-grid {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  column-gap: 1.2rem;
+  row-gap: 0.5rem;
+  margin: 0;
   font-family: var(--mono);
   font-size: 0.9rem;
-  word-break: break-word;
+}
+
+dl.synopsis-grid dt {
+  color: var(--muted);
+}
+
+dl.synopsis-grid dd {
+  margin: 0;
+}
+
+/* --- search: icon morphs into the input itself --- */
+.search-inline {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  flex: 1;
+  justify-content: flex-end;
+  min-width: 0;
+}
+
+.search-inline input[type="checkbox"] {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  opacity: 0;
+}
+
+.search-inline input[type="search"] {
+  flex: 0 0 0%;
+  width: 0;
+  min-width: 0;
+  opacity: 0;
+  padding: 0;
+  margin: 0;
+  border: none;
+  font: inherit;
+  font-family: var(--mono);
+  font-size: 0.85rem;
+  background: transparent;
+  color: var(--ink);
+  transition: flex-basis 0.2s ease, opacity 0.15s ease, padding 0.2s ease;
+}
+
+#search-toggle:checked ~ input[type="search"] {
+  flex: 1 1 auto;
+  width: auto;
+  opacity: 1;
+  padding: 0.4rem 0.6rem;
+  border: 1px solid var(--line);
+  border-radius: 2px;
+}
+
+.search-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.9rem;
+  height: 1.9rem;
+  flex-shrink: 0;
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  cursor: pointer;
+  color: var(--muted);
+}
+
+.search-btn:hover {
+  border-color: var(--ink);
+  color: var(--ink);
+}
+
+.search-btn .i-close {
+  display: none;
+}
+
+#search-toggle:checked ~ .search-btn .i-search {
+  display: none;
+}
+
+#search-toggle:checked ~ .search-btn .i-close {
+  display: block;
+}
+
+#search-empty {
+  padding: 1rem 0;
+}
+
+/* footer */
+footer.site-foot {
+  font-family: var(--mono);
+  font-size: 0.78rem;
+  color: var(--muted);
+  border-top: 1px solid var(--line);
+  margin-top: 1rem;
+  padding: 1.1rem 1.25rem 2rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.75rem 1.5rem;
+  max-width: 920px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+footer.site-foot .who {
+  color: var(--ink);
+}
+
+footer.site-foot nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+}
+
+footer.site-foot a {
+  color: var(--muted);
+  text-decoration: none;
+}
+
+footer.site-foot a:hover {
+  color: var(--accent);
 }

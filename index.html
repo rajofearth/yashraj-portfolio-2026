@@ -1,211 +1,357 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="light dark">
-  <meta name="description" content="Yashraj — CS/IT student and AI/ML practitioner. Team Knull. A portfolio built as raw HTML.">
-  <title>YASHRAJ(1)</title>
-  <link rel="stylesheet" href="css/base.css">
-  <link rel="stylesheet" href="css/layout.css">
-  <link rel="stylesheet" href="css/components.css">
-  <link rel="stylesheet" href="css/print.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="yashraj maher, cs/it student and ai/ml practitioner. a portfolio built as raw html.">
+<title>yashraj</title>
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/print.css">
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
+<div class="page">
+  <nav class="toc" aria-label="table of contents">
+    <details>
+      <summary>contents</summary>
+      <ol>
+        <li><a href="#name">name</a></li>
+        <li><a href="#synopsis">synopsis</a></li>
+        <li><a href="#description">description</a></li>
+        <li><a href="#projects">projects</a></li>
+        <li><a href="#stack">stack</a></li>
+        <li><a href="#writing">writing</a></li>
+        <li><a href="#contact">contact</a></li>
+        <li><a href="#colophon">colophon</a></li>
+      </ol>
+    </details>
+  </nav>
 
-  <header class="manpage-head">
-    <span>YASHRAJ(1)</span>
-    <span>General Commands Manual</span>
-    <span>YASHRAJ(1)</span>
-  </header>
+  <main id="main">
 
-  <div class="page">
-    <nav class="toc" aria-label="Table of contents">
-      <details open>
-        <summary>Contents</summary>
-        <ol>
-          <li><a href="#name">Name</a></li>
-          <li><a href="#synopsis">Synopsis</a></li>
-          <li><a href="#description">Description</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#stack">Stack</a></li>
-          <li><a href="#contact">Contact</a></li>
-          <li><a href="#colophon">Colophon</a></li>
-        </ol>
-      </details>
-    </nav>
+    <section id="name">
+      <h2>name</h2>
+      <p><strong>yashraj</strong>, cs/it student, ai/ml practitioner, full-stack and systems developer</p>
+    </section>
 
-    <main id="main">
+    <section id="synopsis">
+      <h2>synopsis</h2>
+      <dl class="synopsis-grid">
+        <dt>--github</dt><dd><a href="https://github.com/rajofearth" target="_blank" rel="noopener">rajofearth</a></dd>
+        <dt>--huggingface</dt><dd><a href="https://huggingface.co/rajofearth" target="_blank" rel="noopener">rajofearth</a></dd>
+        <dt>--writing</dt><dd><a href="https://yashrajmaher.com" target="_blank" rel="noopener">yashrajmaher.com</a></dd>
+        <dt>--x</dt><dd><a href="https://x.com/yashrajmaher" target="_blank" rel="noopener">@yashrajmaher</a></dd>
+      </dl>
+    </section>
 
-      <section id="name">
-        <h2>Name</h2>
-        <p><strong>yashraj</strong> — CS/IT student, AI/ML practitioner, builds under <strong>Team Knull</strong></p>
-      </section>
+    <section id="description">
+      <h2>description</h2>
+      <p>you know me, or you're about to. i finish what i start, mostly because leaving something half built bothers me more than staying up late to close it out. everything below is what that habit turned into.</p>
+    </section>
 
-      <section id="synopsis">
-        <h2>Synopsis</h2>
-        <p class="cmd">yashraj [--github <a href="https://github.com/rajofearth" target="_blank" rel="noopener">rajofearth</a>] [--huggingface <a href="https://huggingface.co/rajofearth" target="_blank" rel="noopener">rajofearth</a>] [--writing <a href="https://yashrajmaher.com" target="</a>_blank" rel="noopener">yashrajmaher.com</a>] [--contact]</p>
-      </section>
-
-      <section id="description">
-        <h2>Description</h2>
-        <p>CS/IT student and self-directed AI/ML practitioner</a></section></h2></p>, based in Chhatrapati Sambhajinagar, India. Work spans local LLM infrastructure, computer vision, agentic systems, full-stack development, and native Windows applications — 40+ shipped projects, several hackathon wins. Most of it ships under <strong>Team K</strong>null</strong>, alongside Preetam Gaikwad and Rushikesh Jadhav.</p>
-      </section>
-
-      <section id="projects">
-        <h2>Projects</section></h2></h2>
-
-        <search class="filter-bar">
-         </search> <form>
-            <fieldset>
-              <legend>Filter by domain</legend>
-              <input type="radio" name="filter" id="f-all" checked><label for="f-all">all</label>
-              <input type="radio" name="filter" id="f-cv"></form></fieldset></legend></label><label for="f-cv">vision</label>
-              </label><input type="radio" name="filter" id="f-systems"><label for="f-systems">systems</label>
-              </label><input type="radio" name="filter" id="f-ml"><label for="f-ml">ml</label>
-              </label><input type="radio" name="filter" id="f-native"><label for="f-native">native</label>
-            </fieldset>
-         </label> </form>
-        </search>
-
-        <div id="projects"></div>
-
-          <details class="project" data-tags="systems">
-            </details><summary><span class="</summary>name">castra(6)</span></span><span class="tag">rust · semantic search daemon</span></span></summary>
-            <p>A standalone Rust intelligence</p> platform: a semantic search daemon on SQLite with FTS5 and sqlite-vec, talking over named pipes, with an ONNX subprocess handling embedding inference. <em></em>calbum</em> is its first client.</p>
-            <table>
-              <caption>castra — spec</table></caption></caption>
-              <tbody>
-                <tr><th scope="</tbody></tr>row">index</th><td>SQLite + FTS5 + sqlite-vec</td></tr>
-                </th></td><tr><th scope="row">ipc</th></tr></th><td>named pipes</td></tr></td>
-                <tr><th scope="row"</tr>>inference</th><td>ONNX, subprocess</td></tr>
-                <tr><th scope="row">first client</th><td>calbum</td></tr></td>
-              </tbody>
-            </table>
-          </details>
-
-          </tr></th></td><details class="project" data-tags="native systems">
-            <summary><span class="name">calbum(1)</details></summary></span></span><span class="tag">native windows · C17</span></span></summary>
-            <p>A native Windows application in C17</p> on Win32, Direct3D 11, Direct2D, and DirectWrite — unity build, arena allocator. Modernized toward a Windows 11 Fluent aesthetic: Mica backdrop, DWM compositing, SDF-rounded corners, a Gaussian-blur backdrop for overlays, a Zed-inspired topbar.</p>
-            <table>
-              <caption>calbum — spec</caption>
-              <tbody</table>>
-                <tr</caption>><th scope="row">language</th><td>C17</td></tr>
-                <tr><th scope="</th>row">graphics</th><</td>td>D3D11, D2D, DirectWrite</td></tr></tr></th>
-                <tr><th scope="row">memory</th><</tr></th>td>arena allocator, unity build</td></tr>
-                <tr><th scope="row">search</th><td>backed by castra</td></tr>
-              </tbody>
-            </table></tr></th>
-          </details>
-
-         </td> <details class="project" data-tags="cv systems">
-            <</details>summary><span class="name">camx2(6)<</span>/span><span class="tag">multi-camera</span> surveillance · CV</span></summary>
-            <p>A multi-camera CCTV surveillance platform. Trained</p> a single-class fall-detection YOLO model and designed a seven-class security schema — fight, gun, knife, burglary, robbery, person, vehicle — with ongoing research into production-viable temporal scene intelligence.</p>
-            <table>
-              <caption>camx2 — measured</caption>
-              <tbody>
-                <tr><th scope="row">fall detection, mAP50</th><td></table>0.92</td><td></caption></tbody></tr></th></td></td><meter min="0" max="1" value="0.92" aria-label="mAP50 0.92 of 1"></meter></td></tr>
-                <tr><th scope="row">security schema</th><td>7 classes</td><td></td></tr></meter>
-              </tbody></tr></th>
-            <</td></td>/table>
-          </details>
-
-          <details class="project" data-tags="ml systems">
-            <summary><span class="name">jarvis(1)</span><span class="tag">local llm inference · arm64</span></summary>
-            <p>Optimizing local LLM inference on a Snapdragon X Plus (Adreno X1</details>-45, 16GB RAM, Windows ARM64) using</summary></span> the OpenCL Ad</span></p>reno build of llama.cpp. Also deployed Gemma 4 31B on Modal via llama-cpp-python with a persistent volume, and configured multi-model serving through llama.cpp preset files.</p>
-            <table>
-              <caption>jarvis —</table></caption> measured</caption>
-              <tbody>
-                <tr></tbody></tr><th scope="row">hardware</th><td>Snapdragon X Plus /</th></td> Adreno X1-45</td><td></td></tr></td>
-                <tr></tr><th scope="row">throughput, LFM2.5-8B-A1B</th></th><td>38–41 t/s</td></td><td></td><meter min="0" max="60" value="40" aria-label="40 tokens per second of 60"></meter></td></tr>
-                </meter><tr><th scope="row">cloud</th><td>Gemma 4 31B on Modal</td><td></tr></td></tr>
-             </th></td></td> </tbody>
-            </table>
-          </details>
-
-          <details class="project" data-tags="native">
-            <summary><span class="name">muxics(1)</span><span class="tag">desktop music player</details></summary></span><</span></span>/summary>
-            <p>A desktop music player built</p> with Electron, Vite, React, and Tailwind, combining local playback with YouTube Music integration. Recently decomposed a monolithic <code>ytmusic.ts</code> into five backend modules, and split a single Zustand store into five, coordinated by a <code></code></code>sessionInit</code> orchestrator.</p>
-            <table>
-              <caption>muxics — spec</table></caption></caption>
-              <tbody>
-                <tr><th scope="row">stack</th><td></tbody></tr></th></td>Electron + Vite + React + Tailwind</td></tr>
-                <tr><th scope="row">post-refactor</th><td>5 backend modules, 5 stores</td></tr>
-              </tbody>
-            </table>
-          </details>
-
-          <details class="project" data-tags="ml">
-            <summary><span class="name">chinchilla-1.73m(6)</span></tr></th><span class="tag"></td></details>llm, trained</summary></span> from scratch</span></span></summary>
-            <p>A 73.5M-parameter language model (nanochat</p>/d6 architecture) trained from scratch on two A10G GPUs on Modal, then instruction-tuned on SmolTalk, MMLU, and GSM8K with knowledge distillation from LFM2.5-350M. Shipped with a write-up and a Hugging Face Space.</p>
-            <table>
-              <caption>chinchilla-1.73m — spec</table></caption></caption>
-              <tbody>
-                <tr><th scope="row">parameters</th><td>73.5M</tbody></tr></th></td></td></tr>
-                <tr></tr><th scope="row">architecture</th><td>nanochat/d6</th></td></td></tr>
-                <tr><th scope="row">pretraining compute</th><td>2× A10G</tr></th></td>, Modal</td></tr>
-                <tr><th scope="row">fine-tune data</th></tr></th><td>SmolTalk, MMLU</td>, GSM8K</td></tr>
-              </tbody>
-            </table>
-          </details>
-
+    <section id="projects">
+      <div class="section-head">
+        <h2>projects</h2>
+        <div class="search-inline">
+          <input type="checkbox" id="search-toggle">
+          <input type="search" id="project-search-input" placeholder="search projects" aria-label="search projects, stack, and descriptions">
+          <label class="search-btn" for="search-toggle" aria-label="toggle project search">
+            <svg class="i-search" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+            <svg class="i-close" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="5" y1="5" x2="19" y2="19"></line><line x1="19" y1="5" x2="5" y2="19"></line></svg>
+          </label>
         </div>
-      </section>
+      </div>
 
-      <section id="stack">
-        <h2>Stack</h2>
-        <table>
-          <caption>domains, not a claim — see PROJECTS for the receipts</caption>
-          <thead><tr><th scope="col">domain</th></section><th scope="col">tools</th</h2>></tr></thead>
-          </table></caption></thead></tr></th></th><tbody>
-            <tr><td>computer vision</td><td>YOLO — fall &amp; weapon/violence detection, UCF Crime</td></tr>
-           </tbody></tr></td> </td><tr><td>local inference</td><td>llama.cpp, OpenCL Adreno, Windows ARM64</td></tr>
-            <tr><td>model training</td><td>pretraining (nanochat), LoRA/DPO fine-tuning, Unsloth, Modal</td></tr>
-            <tr><td>systems</td><td>Rust, C17, Win32 / D3D11 / D2D</tr></td></td></tr></td></td></tr></td></td></td></tr>
-            <tr><td>full-stack</td><td></td></tr>Electron, Vite, React</td>, Tailwind</td></tr>
-          </tbody>
-        </table>
-      </section>
+      <search class="filter-bar">
+        <form>
+          <fieldset>
+            <legend>filter by domain</legend>
+            <input type="radio" name="filter" id="f-all" checked><label for="f-all">all</label>
+            <input type="radio" name="filter" id="f-cv"><label for="f-cv">vision</label>
+            <input type="radio" name="filter" id="f-ml"><label for="f-ml">ml</label>
+            <input type="radio" name="filter" id="f-systems"><label for="f-systems">systems</label>
+            <input type="radio" name="filter" id="f-native"><label for="f-native">native</label>
+            <input type="radio" name="filter" id="f-web"><label for="f-web">web</label>
+          </fieldset>
+        </form>
+      </search>
 
-      <section id="contact">
-        <h2>Contact</h2>
-        <p>For collaboration, hiring</section></h2></p>, or just to talk shop.</p>
-        <button type="button" command="show-modal" commandfor="contact-dialog">open contact card</button>
+      <div id="projects">
 
-        <dialog id="contact-dialog">
-          </button></dialog><form class="contact-form" method="dialog">
-            <p><strong>yashraj</strong> · Team Knull</form></p></strong></p>
-            <p></p><a href="mailto:hello@yashrajmaher.com">hello@yash</a>rajmaher.com</a> — replace with your real address</p>
-            <label for="msg-name"></label>your name</label>
-            <input id="msg-name" name="name" required placeholder=" ">
-            <p></p>
-            <label for="msg-email">your email</label>
-            <input id="msg-email" name="email" type="email" required placeholder=" "></p>
-            <p></p>
-            <label for="msg-body">message</label></label>
-            </p></label><textarea id="msg-body" name="message" rows="3" required placeholder=" "></textarea>
-            <p style="display:flex; gap:.6rem; margin-top:1rem;">
-              </textarea></p><button type="submit">done</button>
-              </button><button type="button" command="close" commandfor="contact-dialog">cancel</button>
-            </p>
-          </form>
-        </dialog>
-      </section>
+        <details class="project" data-tags="systems">
+          <summary>
+            <span class="proj-left"><span class="name">castra</span></span>
+            <span class="proj-date">04/26-05/26</span>
+            <span class="tag">rust, semantic search daemon</span>
+          </summary>
+          <p>a standalone rust intelligence platform, named for the roman castra, the fortified camp a legion built to hold ground and watch the horizon. this one holds an index instead: a semantic search daemon on sqlite with fts5 and sqlite-vec, talking over named pipes, with an onnx subprocess handling embedding inference. calbum is its first client.</p>
+          <div class="table-wrap"><table>
+            <caption>castra spec</caption>
+            <tbody>
+              <tr><th scope="row">index</th><td>sqlite + fts5 + sqlite-vec</td></tr>
+              <tr><th scope="row">ipc</th><td>named pipes</td></tr>
+              <tr><th scope="row">inference</th><td>onnx, subprocess</td></tr>
+              <tr><th scope="row">first client</th><td>calbum</td></tr>
+            </tbody>
+          </table></div>
+        </details>
 
-      </button><section id="colophon">
-        <h2>Colophon</h2>
-        <p>Set in the system serif for reading and the system monospace for structure</section></h2></p> — no webfonts, no layout shift, no JavaScript. HTML supplies the behavior (<code>&lt</code>;details&gt;</code>, <code></code>&lt;dialog&gt;</code>, command invokers, <code>:has()</code> filtering); CSS supplies spacing, rhythm, and native control theming only. Built by Team Knull.</p>
-      </section>
+        <details class="project" data-tags="native systems">
+          <summary>
+            <span class="proj-left"><span class="name">calbum</span></span>
+            <span class="proj-date">02/26-03/26</span>
+            <span class="tag">native windows, C17</span>
+          </summary>
+          <p>a native windows app in c17 on win32, direct3d 11, direct2d, and directwrite, unity build, arena allocator. pushed toward a windows 11 fluent look: mica backdrop, dwm compositing, sdf rounded corners, a gaussian blur backdrop for overlays, a zed inspired topbar.</p>
+          <div class="table-wrap"><table>
+            <caption>calbum spec</caption>
+            <tbody>
+              <tr><th scope="row">language</th><td>c17</td></tr>
+              <tr><th scope="row">graphics</th><td>d3d11, d2d, directwrite</td></tr>
+              <tr><th scope="row">memory</th><td>arena allocator, unity build</td></tr>
+              <tr><th scope="row">search</th><td>backed by castra</td></tr>
+            </tbody>
+          </table></div>
+        </details>
 
-    </main>
-  </div>
+        <details class="project" data-tags="cv systems">
+          <summary>
+            <span class="proj-left"><span class="name">camx2</span></span>
+            <span class="proj-date">10/25-12/25</span>
+            <span class="tag">multi camera surveillance, cv</span>
+          </summary>
+          <p>a multi camera cctv surveillance platform. trained a single class fall detection yolo model and designed a seven class security schema, fight, gun, knife, burglary, robbery, person, vehicle, with ongoing work on production viable temporal scene intelligence.</p>
+          <div class="table-wrap"><table>
+            <caption>camx2 measured</caption>
+            <tbody>
+              <tr><th scope="row">fall detection, mAP50</th><td>0.92</td><td><meter min="0" max="1" value="0.92" aria-label="mAP50 0.92 of 1"></meter></td></tr>
+              <tr><th scope="row">security schema</th><td>7 classes</td><td></td></tr>
+            </tbody>
+          </table></div>
+        </details>
 
-  <footer class="manpage-foot">
-    <span>Team Knull</span>
-    <span>Chhatrapati Sambhajinagar</span>
-    <span>YASHRAJ(1)</span>
-  </footer>
+        <details class="project" data-tags="ml systems">
+          <summary>
+            <span class="proj-left"><span class="name">jarvis</span></span>
+            <span class="proj-date">07/25-08/25</span>
+            <span class="tag">local llm inference, arm64</span>
+          </summary>
+          <p>optimizing local llm inference on a snapdragon x plus (adreno x1-45, 16gb ram, windows arm64) using the opencl adreno build of llama.cpp. also deployed gemma 4 31b on modal via llama-cpp-python with a persistent volume, and set up multi model serving through llama.cpp preset files.</p>
+          <div class="table-wrap"><table>
+            <caption>jarvis measured</caption>
+            <tbody>
+              <tr><th scope="row">hardware</th><td>snapdragon x plus / adreno x1-45</td><td></td></tr>
+              <tr><th scope="row">throughput, LFM2.5-8B-A1B</th><td>38–41 t/s</td><td><meter min="0" max="60" value="40" aria-label="40 tokens per second of 60"></meter></td></tr>
+              <tr><th scope="row">cloud</th><td>gemma 4 31b on modal</td><td></td></tr>
+            </tbody>
+          </table></div>
+        </details>
+
+        <details class="project" data-tags="ml">
+          <summary>
+            <span class="proj-left"><span class="name">chinchilla-1.73m</span></span>
+            <span class="proj-date">04/25-05/25</span>
+            <span class="tag">llm, trained from scratch</span>
+          </summary>
+          <p>a 73.5m parameter language model (nanochat/d6 architecture) trained from scratch on two a10g gpus on modal, then instruction tuned on smoltalk, mmlu, and gsm8k with knowledge distillation from lfm2.5-350m. shipped with a write up and a hugging face space.</p>
+          <div class="table-wrap"><table>
+            <caption>chinchilla-1.73m spec</caption>
+            <tbody>
+              <tr><th scope="row">parameters</th><td>73.5m</td></tr>
+              <tr><th scope="row">architecture</th><td>nanochat/d6</td></tr>
+              <tr><th scope="row">pretraining compute</th><td>2× a10g, modal</td></tr>
+              <tr><th scope="row">fine-tune data</th><td>smoltalk, mmlu, gsm8k</td></tr>
+            </tbody>
+          </table></div>
+        </details>
+
+        <details class="project" data-tags="native web">
+          <summary>
+            <span class="proj-left"><span class="name">muxics</span></span>
+            <span class="proj-date">07/24-09/24</span>
+            <span class="tag">desktop music player</span>
+          </summary>
+          <p>a winamp inspired cross platform desktop music player and unofficial youtube music client, local playback plus streaming. built with electron and react, recently split a monolithic ytmusic.ts into five backend modules, and one zustand store into five, coordinated by a sessioninit orchestrator.</p>
+          <div class="table-wrap"><table>
+            <caption>muxics spec</caption>
+            <tbody>
+              <tr><th scope="row">stack</th><td>electron + vite + react + tailwind</td></tr>
+              <tr><th scope="row">post-refactor</th><td>5 backend modules, 5 stores</td></tr>
+              <tr><th scope="row">source</th><td><a href="https://github.com/rajofearth/muxics" target="_blank" rel="noopener">github.com/rajofearth/muxics</a></td></tr>
+            </tbody>
+          </table></div>
+        </details>
+
+        <details class="project" data-tags="web">
+          <summary>
+            <span class="proj-left"><span class="name">yotes</span></span>
+            <span class="proj-date">01/24-02/24</span>
+            <span class="tag">privacy-first notes app</span>
+          </summary>
+          <p>a privacy first notes app with real time sync, end to end encryption, and ai powered search summaries, no subscriptions, no data mining. built with convex, supabase, and react as a pwa.</p>
+          <div class="table-wrap"><table>
+            <caption>yotes spec</caption>
+            <tbody>
+              <tr><th scope="row">stack</th><td>react, convex, supabase, pwa</td></tr>
+              <tr><th scope="row">privacy</th><td>end to end encrypted</td></tr>
+              <tr><th scope="row">source</th><td><a href="https://github.com/rajofearth/yotes" target="_blank" rel="noopener">github.com/rajofearth/yotes</a></td></tr>
+            </tbody>
+          </table></div>
+        </details>
+
+        <details class="project" data-tags="web">
+          <summary>
+            <span class="proj-left"><span class="name">bukmarks</span></span>
+            <span class="proj-date">05/24-06/24</span>
+            <span class="tag">bookmark platform</span>
+          </summary>
+          <p>a fast cross platform bookmark platform that imports messy chromium bookmarks and turns them into a clean, searchable, minimal interface usable outside the browser's default ux.</p>
+          <div class="table-wrap"><table>
+            <caption>bukmarks spec</caption>
+            <tbody>
+              <tr><th scope="row">stack</th><td>next.js, typescript, tailwind css 4, convex + better auth</td></tr>
+              <tr><th scope="row">extras</th><td>chrome & firefox extension builds</td></tr>
+              <tr><th scope="row">source</th><td><a href="https://github.com/rajofearth/bukmarks" target="_blank" rel="noopener">github.com/rajofearth/bukmarks</a></td></tr>
+            </tbody>
+          </table></div>
+        </details>
+
+        <details class="project" data-tags="web">
+          <summary>
+            <span class="proj-left"><span class="name">study-notes-hub</span></span>
+            <span class="proj-date">-01/24</span>
+            <span class="tag">edtech platform</span>
+          </summary>
+          <p>started as free notes, people kept photocopying them and reselling the chits, so it became a proper platform with locked down pdf viewing, semester filters, and progress tracking.</p>
+          <div class="table-wrap"><table>
+            <caption>study-notes-hub spec</caption>
+            <tbody>
+              <tr><th scope="row">stack</th><td>next.js, prisma, cloudflare</td></tr>
+              <tr><th scope="row">source</th><td><a href="https://github.com/rajofearth/study-notes-hub" target="_blank" rel="noopener">github.com/rajofearth/study-notes-hub</a></td></tr>
+            </tbody>
+          </table></div>
+        </details>
+
+        <details class="project" data-tags="native">
+          <summary>
+            <span class="proj-left"><span class="name">avdbuddy-win</span></span>
+            <span class="proj-date">10/23-11/23</span>
+            <span class="tag">android virtual device manager</span>
+          </summary>
+          <p>a windows app for creating and managing android virtual devices without opening android studio.</p>
+          <div class="table-wrap"><table>
+            <caption>avdbuddy-win spec</caption>
+            <tbody>
+              <tr><th scope="row">platform</th><td>windows</td></tr>
+              <tr><th scope="row">source</th><td><a href="https://github.com/rajofearth/avdbuddy-win" target="_blank" rel="noopener">github.com/rajofearth/avdbuddy-win</a></td></tr>
+            </tbody>
+          </table></div>
+        </details>
+
+      </div>
+      <p id="search-empty" class="contact-note" hidden>we don't have anything for you, bro.</p>
+    </section>
+
+    <section id="stack">
+      <h2>stack</h2>
+      <p class="contact-note">domains, not a claim, see projects above for the receipts.</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th scope="col">domain</th><th scope="col">tools</th></tr></thead>
+        <tbody>
+          <tr><td>web & product</td><td>next.js, react, react native, typescript, tailwind, prisma, convex, supabase, cloudflare, vercel</td></tr>
+          <tr><td>native & systems</td><td>c17, win32, d3d11, d2d, directwrite, rust, winui 3</td></tr>
+          <tr><td>computer vision</td><td>yolo, fall & weapon/violence detection, ucf crime</td></tr>
+          <tr><td>ml & local inference</td><td>llama.cpp, opencl adreno, lora/dpo fine-tuning, unsloth, modal, nanochat pretraining</td></tr>
+          <tr><td>tooling</td><td>python, flask, sql, git, figma</td></tr>
+        </tbody>
+      </table></div>
+    </section>
+
+    <section id="writing">
+      <h2>writing</h2>
+      <p class="contact-note">selected posts from <a href="https://yashrajmaher.com/my-words" target="_blank" rel="noopener">yashrajmaher.com/my-words</a>.</p>
+      <ul class="writing-list">
+        <li><a href="https://yashrajmaher.com/my-words/lfm-ucf" target="_blank" rel="noopener"><time datetime="2026-03-31">2026.03.31</time><span class="title">i fine-tuned a vision model for crime detection on a free gpu</span></a></li>
+        <li><a href="https://yashrajmaher.com/my-words/Your-Universe-Because-Your-Brain-Deserves-Better-Than-Cat-Videos" target="_blank" rel="noopener"><time datetime="2024-11-02">2024.11.02</time><span class="title">your universe, because your brain deserves better than cat videos</span></a></li>
+        <li><a href="https://yashrajmaher.com/my-words/automating-jellyfin-music-library-with-python" target="_blank" rel="noopener"><time datetime="2024-10-27">2024.10.27</time><span class="title">how i automated my jellyfin music library cleanup with python</span></a></li>
+        <li><a href="https://yashrajmaher.com/my-words/yotes" target="_blank" rel="noopener"><time datetime="2024-02-26">2024.02.26</time><span class="title">yotes, my quest to build a notes app that's actually mine</span></a></li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>contact</h2>
+      <p>for collaboration, hiring, or just to talk shop.</p>
+      <div class="contact-links">
+        <a href="mailto:maheryashraj@gmail.com">maheryashraj@gmail.com</a>
+        <a href="https://x.com/yashrajmaher" target="_blank" rel="noopener">@yashrajmaher on x, dms open</a>
+      </div>
+      <button type="button" command="show-modal" commandfor="contact-dialog">open contact card</button>
+
+      <dialog id="contact-dialog">
+        <span class="card-mark" aria-hidden="true">ym</span>
+        <p class="card-name">yashraj maher</p>
+        <p class="card-role">cs/it student, ai/ml practitioner</p>
+        <p class="contact-note">the real card, a proper visual one, lives here later. this is just the seat waiting for it, a small nod to meishi, the handed-over-with-both-hands kind.</p>
+        <button type="button" command="close" commandfor="contact-dialog">close</button>
+      </dialog>
+    </section>
+
+    <section id="colophon">
+      <h2>colophon</h2>
+      <p>colophon comes from an old ionian city, famous only for its cavalry, so decisive in battle that adding them was called the finishing stroke. scribes borrowed the word for the note that closes a manuscript, the cavalry arriving at the very end to settle things. think of this whole page as a small book about one person, and this is that closing note. everything above it, the projects, the stack, the words, is a running account of what's been built and what's still being learned. none of it is finished, it isn't meant to be, there's always something rolled halfway up the hill, about to roll back down. that's fine. you push it again tomorrow.</p>
+    </section>
+
+  </main>
+</div>
+
+<footer class="site-foot">
+  <span class="who">yashraj maher · mmxxvi</span>
+  <nav aria-label="footer">
+    <a href="https://github.com/rajofearth" target="_blank" rel="noopener">github</a>
+    <a href="https://huggingface.co/rajofearth" target="_blank" rel="noopener">huggingface</a>
+    <a href="https://x.com/yashrajmaher" target="_blank" rel="noopener">x</a>
+    <a href="#writing">writing</a>
+    <a href="#main">back to top ↑</a>
+  </nav>
+</footer>
+
+<script>
+  // the one deliberate exception on this page: css can't compare an
+  // input's value against arbitrary element text, so live search needs this.
+  // everything else stays script-free. it only filters visibility, it
+  // never touches the open/closed state of a project.
+  (function(){
+    var input = document.getElementById('project-search-input');
+    var toggle = document.getElementById('search-toggle');
+    var empty = document.getElementById('search-empty');
+    if (!input) return;
+
+    function projects(){ return document.querySelectorAll('#projects .project'); }
+
+    function applyFilter(){
+      var q = input.value.trim().toLowerCase();
+      projects().forEach(function(p){
+        p.style.display = (!q || p.textContent.toLowerCase().indexOf(q) !== -1) ? '' : 'none';
+      });
+      var anyVisible = Array.prototype.some.call(projects(), function(p){ return p.offsetParent !== null; });
+      if (empty) empty.hidden = !(q && !anyVisible);
+    }
+
+    input.addEventListener('input', applyFilter);
+
+    // closing the search via the icon shouldn't leave a stale filter behind
+    if (toggle){
+      toggle.addEventListener('change', function(){
+        if (!toggle.checked){
+          input.value = '';
+          projects().forEach(function(p){ p.style.display = ''; });
+          if (empty) empty.hidden = true;
+        }
+      });
+    }
+  })();
+</script>
 </body>
 </html>
-</code></footer></span></span></span>

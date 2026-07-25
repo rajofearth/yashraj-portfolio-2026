@@ -6,6 +6,7 @@
   --muted: #6b6558;
   --line: #dcd7c9;
   --accent: #3c4d63;
+  --err: #a5453f;
   --mono: ui-monospace, "SF Mono", "Cascadia Mono", Menlo, Consolas, monospace;
   --serif: ui-serif, Georgia, "Times New Roman", serif;
   color-scheme: light dark;
@@ -18,6 +19,7 @@
     --muted: #8c8778;
     --line: #2a2a24;
     --accent: #d99a4e;
+    --err: #e0685f;
   }
 }
 
@@ -25,10 +27,17 @@
 *::before,
 *::after {
   box-sizing: border-box;
+  min-width: 0;
 }
 
 html {
   scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+body {
+  overflow-x: hidden;
+  width: 100%;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -48,15 +57,23 @@ body {
   accent-color: var(--accent);
 }
 
+@media (max-width: 480px) {
+  body {
+    font-size: 15.5px;
+  }
+}
+
 a {
   color: var(--accent);
   text-underline-offset: 3px;
+  overflow-wrap: anywhere;
 }
 
 a:focus-visible,
 button:focus-visible,
 summary:focus-visible,
-input:focus-visible {
+input:focus-visible,
+label:focus-within {
   outline: 2px solid var(--accent);
   outline-offset: 3px;
 }
@@ -64,17 +81,29 @@ input:focus-visible {
 /* skip-link */
 .skip-link {
   position: absolute;
-  left: -999px;
-  top: auto;
+  top: -40px;
+  left: 0;
   background: var(--ink);
   color: var(--paper);
   padding: 0.6rem 1rem;
   font-family: var(--mono);
   font-size: 0.85rem;
   z-index: 10;
+  transition: top 0.15s ease;
 }
 
 .skip-link:focus {
-  left: 1rem;
-  top: 1rem;
+  top: 0;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+  padding: 0;
+  margin: -1px;
 }

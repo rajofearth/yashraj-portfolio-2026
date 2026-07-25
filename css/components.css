@@ -69,6 +69,10 @@ search.filter-bar input:focus-visible + label {
   display: none;
 }
 
+#projects:has(#f-web:checked) .project:not([data-tags~="web"]) {
+  display: none;
+}
+
 details.project {
   padding: 0.9rem 0;
 }
@@ -76,11 +80,10 @@ details.project {
 details.project summary {
   list-style: none;
   cursor: pointer;
-  display: flex;
-  justify-content: space-between;
+  display: grid;
+  grid-template-columns: 12rem 1fr auto;
+  column-gap: 1rem;
   align-items: baseline;
-  gap: 1rem;
-  flex-wrap: wrap;
 }
 
 details.project summary::-webkit-details-marker {
@@ -91,30 +94,60 @@ details.project summary::marker {
   content: "";
 }
 
-details.project summary::before {
-  content: "▸ ";
+details.project .proj-left {
   font-family: var(--mono);
-  color: var(--muted);
-  margin-right: 0.15rem;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
-details.project[open] summary::before {
+details.project .proj-left::before {
+  content: "▸ ";
+  color: var(--muted);
+  font-weight: 400;
+}
+
+details.project[open] .proj-left::before {
   content: "▾ ";
 }
 
-details.project summary .name {
+details.project .proj-date {
   font-family: var(--mono);
-  font-weight: 600;
+  font-size: 0.78rem;
+  color: var(--muted);
+  text-align: center;
+  white-space: nowrap;
 }
 
-details.project summary .tag {
+details.project .tag {
   font-family: var(--mono);
   font-size: 0.8rem;
   color: var(--muted);
+  text-align: right;
 }
 
 details.project p {
   margin: 0.8rem 0;
+}
+
+details.project a {
+  font-family: var(--mono);
+  font-size: 0.82rem;
+}
+
+@media (max-width: 640px) {
+  details.project summary {
+    grid-template-columns: 1fr;
+    row-gap: 0.2rem;
+  }
+  details.project .proj-date,
+  details.project .tag {
+    text-align: left;
+  }
+  details.project .proj-left {
+    white-space: normal;
+  }
 }
 
 /* smooth native accordion — progressively enhanced */
@@ -123,13 +156,11 @@ details.project p {
     details.project {
       interpolate-size: allow-keywords;
     }
-
     details.project::details-content {
       overflow: clip;
       height: 0;
       transition: height 0.28s ease, content-visibility 0.28s allow-discrete;
     }
-
     details.project[open]::details-content {
       height: auto;
     }
@@ -137,6 +168,12 @@ details.project p {
 }
 
 /* ── tables ── */
+
+.table-wrap {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  max-width: 100%;
+}
 
 table {
   width: 100%;
@@ -166,6 +203,7 @@ th {
   font-weight: 600;
   color: var(--muted);
   font-size: 0.78rem;
+  white-space: nowrap;
 }
 
 meter {
@@ -174,50 +212,123 @@ meter {
   height: 0.7rem;
 }
 
-/* ── contact form ── */
+/* ── writing list ── */
 
-form.contact-form p {
-  margin: 0.6rem 0;
+.writing-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
 }
 
-form.contact-form label {
-  display: block;
-  font-family: var(--mono);
-  font-size: 0.78rem;
-  color: var(--muted);
-  margin-bottom: 0.25rem;
+.writing-list li {
+  border-bottom: 1px solid var(--line);
 }
 
-form.contact-form input,
-form.contact-form textarea {
-  width: 100%;
-  font: inherit;
-  font-family: var(--serif);
-  padding: 0.5rem 0.6rem;
-  background: transparent;
+.writing-list a {
+  display: flex;
+  gap: 1rem;
+  align-items: baseline;
+  padding: 0.65rem 0;
+  text-decoration: none;
   color: var(--ink);
-  border: 1px solid var(--line);
-  border-radius: 2px;
+  min-width: 0;
 }
 
-form.contact-form :invalid:not(:placeholder-shown) {
-  border-color: #a5453f;
+.writing-list a:hover {
+  color: var(--accent);
+}
+
+.writing-list a:hover .title {
+  text-decoration: underline;
+}
+
+.writing-list time {
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  color: var(--muted);
+  flex-shrink: 0;
+  padding-top: 0.15rem;
+}
+
+.writing-list .title {
+  flex: 1;
+  min-width: 0;
+}
+
+/* ── contact ── */
+
+.contact-links {
+  font-family: var(--mono);
+  font-size: 0.85rem;
+  margin: 0.6rem 0 1.1rem;
+}
+
+.contact-links a {
+  display: block;
+  margin: 0.3rem 0;
+}
+
+.contact-note {
+  font-size: 0.82rem;
+  color: var(--muted);
 }
 
 /* ── dialog ── */
 
 dialog {
+  position: relative;
+  overflow: hidden;
   border: 1px solid var(--line);
   border-radius: 2px;
-  padding: 1.4rem 1.5rem;
+  padding: 1.7rem 1.6rem 1.4rem;
   background: var(--paper);
   color: var(--ink);
-  max-width: 420px;
+  max-width: 340px;
   width: calc(100% - 2rem);
+}
+
+dialog::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: var(--accent);
 }
 
 dialog::backdrop {
   background: rgb(0 0 0 / 0.35);
+}
+
+.card-mark {
+  position: absolute;
+  top: 1rem;
+  right: 1.2rem;
+  width: 1.9rem;
+  height: 1.9rem;
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.03em;
+  color: var(--muted);
+}
+
+dialog .card-name {
+  font-family: var(--mono);
+  font-size: 1.05rem;
+  font-weight: 600;
+  margin: 0 2.4rem 0.3rem 0;
+}
+
+dialog .card-role {
+  font-size: 0.92rem;
+  color: var(--muted);
+  margin: 0 0 1rem;
 }
 
 /* ── buttons ── */
