@@ -1,0 +1,5 @@
+[run]
+shell = "bun"
+
+[install]
+frozenLockfile = false

@@ -1,0 +1,19 @@
+{
+  "name": "yashraj-portfolio",
+  "version": "1.0.0",
+  "description": "Yashraj — CS/IT student and AI/ML practitioner. Team Knull. A portfolio built as raw HTML.",
+  "type": "module",
+  "scripts": {
+    "dev": "bunx serve . -l 3000",
+    "dev:bun": "bun run --watch build.ts",
+    "clean": "rm -rf dist node_modules",
+    "test": "bun test",
+    "bun:info": "bun --version && echo 'Bun is installed'"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^7"
+  }
+}

@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Yashraj — CS/IT student and AI/ML practitioner. Team Knull. A portfolio built as raw HTML.">
+  <title>YASHRAJ(1)</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/print.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="manpage-head">
+    <span>YASHRAJ(1)</span>
+    <span>General Commands Manual</span>
+    <span>YASHRAJ(1)</span>
+  </header>
+
+  <div class="page">
+    <nav class="toc" aria-label="Table of contents">
+      <details open>
+        <summary>Contents</summary>
+        <ol>
+          <li><a href="#name">Name</a></li>
+          <li><a href="#synopsis">Synopsis</a></li>
+          <li><a href="#description">Description</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#stack">Stack</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="#colophon">Colophon</a></li>
+        </ol>
+      </details>
+    </nav>
+
+    <main id="main">
+
+      <section id="name">
+        <h2>Name</h2>
+        <p><strong>yashraj</strong> — CS/IT student, AI/ML practitioner, builds under <strong>Team Knull</strong></p>
+      </section>
+
+      <section id="synopsis">
+        <h2>Synopsis</h2>
+        <p class="cmd">yashraj [--github <a href="https://github.com/rajofearth" target="_blank" rel="noopener">rajofearth</a>] [--huggingface <a href="https://huggingface.co/rajofearth" target="_blank" rel="noopener">rajofearth</a>] [--writing <a href="https://yashrajmaher.com" target="</a>_blank" rel="noopener">yashrajmaher.com</a>] [--contact]</p>
+      </section>
+
+      <section id="description">
+        <h2>Description</h2>
+        <p>CS/IT student and self-directed AI/ML practitioner</a></section></h2></p>, based in Chhatrapati Sambhajinagar, India. Work spans local LLM infrastructure, computer vision, agentic systems, full-stack development, and native Windows applications — 40+ shipped projects, several hackathon wins. Most of it ships under <strong>Team K</strong>null</strong>, alongside Preetam Gaikwad and Rushikesh Jadhav.</p>
+      </section>
+
+      <section id="projects">
+        <h2>Projects</section></h2></h2>
+
+        <search class="filter-bar">
+         </search> <form>
+            <fieldset>
+              <legend>Filter by domain</legend>
+              <input type="radio" name="filter" id="f-all" checked><label for="f-all">all</label>
+              <input type="radio" name="filter" id="f-cv"></form></fieldset></legend></label><label for="f-cv">vision</label>
+              </label><input type="radio" name="filter" id="f-systems"><label for="f-systems">systems</label>
+              </label><input type="radio" name="filter" id="f-ml"><label for="f-ml">ml</label>
+              </label><input type="radio" name="filter" id="f-native"><label for="f-native">native</label>
+            </fieldset>
+         </label> </form>
+        </search>
+
+        <div id="projects"></div>
+
+          <details class="project" data-tags="systems">
+            </details><summary><span class="</summary>name">castra(6)</span></span><span class="tag">rust · semantic search daemon</span></span></summary>
+            <p>A standalone Rust intelligence</p> platform: a semantic search daemon on SQLite with FTS5 and sqlite-vec, talking over named pipes, with an ONNX subprocess handling embedding inference. <em></em>calbum</em> is its first client.</p>
+            <table>
+              <caption>castra — spec</table></caption></caption>
+              <tbody>
+                <tr><th scope="</tbody></tr>row">index</th><td>SQLite + FTS5 + sqlite-vec</td></tr>
+                </th></td><tr><th scope="row">ipc</th></tr></th><td>named pipes</td></tr></td>
+                <tr><th scope="row"</tr>>inference</th><td>ONNX, subprocess</td></tr>
+                <tr><th scope="row">first client</th><td>calbum</td></tr></td>
+              </tbody>
+            </table>
+          </details>
+
+          </tr></th></td><details class="project" data-tags="native systems">
+            <summary><span class="name">calbum(1)</details></summary></span></span><span class="tag">native windows · C17</span></span></summary>
+            <p>A native Windows application in C17</p> on Win32, Direct3D 11, Direct2D, and DirectWrite — unity build, arena allocator. Modernized toward a Windows 11 Fluent aesthetic: Mica backdrop, DWM compositing, SDF-rounded corners, a Gaussian-blur backdrop for overlays, a Zed-inspired topbar.</p>
+            <table>
+              <caption>calbum — spec</caption>
+              <tbody</table>>
+                <tr</caption>><th scope="row">language</th><td>C17</td></tr>
+                <tr><th scope="</th>row">graphics</th><</td>td>D3D11, D2D, DirectWrite</td></tr></tr></th>
+                <tr><th scope="row">memory</th><</tr></th>td>arena allocator, unity build</td></tr>
+                <tr><th scope="row">search</th><td>backed by castra</td></tr>
+              </tbody>
+            </table></tr></th>
+          </details>
+
+         </td> <details class="project" data-tags="cv systems">
+            <</details>summary><span class="name">camx2(6)<</span>/span><span class="tag">multi-camera</span> surveillance · CV</span></summary>
+            <p>A multi-camera CCTV surveillance platform. Trained</p> a single-class fall-detection YOLO model and designed a seven-class security schema — fight, gun, knife, burglary, robbery, person, vehicle — with ongoing research into production-viable temporal scene intelligence.</p>
+            <table>
+              <caption>camx2 — measured</caption>
+              <tbody>
+                <tr><th scope="row">fall detection, mAP50</th><td></table>0.92</td><td></caption></tbody></tr></th></td></td><meter min="0" max="1" value="0.92" aria-label="mAP50 0.92 of 1"></meter></td></tr>
+                <tr><th scope="row">security schema</th><td>7 classes</td><td></td></tr></meter>
+              </tbody></tr></th>
+            <</td></td>/table>
+          </details>
+
+          <details class="project" data-tags="ml systems">
+            <summary><span class="name">jarvis(1)</span><span class="tag">local llm inference · arm64</span></summary>
+            <p>Optimizing local LLM inference on a Snapdragon X Plus (Adreno X1</details>-45, 16GB RAM, Windows ARM64) using</summary></span> the OpenCL Ad</span></p>reno build of llama.cpp. Also deployed Gemma 4 31B on Modal via llama-cpp-python with a persistent volume, and configured multi-model serving through llama.cpp preset files.</p>
+            <table>
+              <caption>jarvis —</table></caption> measured</caption>
+              <tbody>
+                <tr></tbody></tr><th scope="row">hardware</th><td>Snapdragon X Plus /</th></td> Adreno X1-45</td><td></td></tr></td>
+                <tr></tr><th scope="row">throughput, LFM2.5-8B-A1B</th></th><td>38–41 t/s</td></td><td></td><meter min="0" max="60" value="40" aria-label="40 tokens per second of 60"></meter></td></tr>
+                </meter><tr><th scope="row">cloud</th><td>Gemma 4 31B on Modal</td><td></tr></td></tr>
+             </th></td></td> </tbody>
+            </table>
+          </details>
+
+          <details class="project" data-tags="native">
+            <summary><span class="name">muxics(1)</span><span class="tag">desktop music player</details></summary></span><</span></span>/summary>
+            <p>A desktop music player built</p> with Electron, Vite, React, and Tailwind, combining local playback with YouTube Music integration. Recently decomposed a monolithic <code>ytmusic.ts</code> into five backend modules, and split a single Zustand store into five, coordinated by a <code></code></code>sessionInit</code> orchestrator.</p>
+            <table>
+              <caption>muxics — spec</table></caption></caption>
+              <tbody>
+                <tr><th scope="row">stack</th><td></tbody></tr></th></td>Electron + Vite + React + Tailwind</td></tr>
+                <tr><th scope="row">post-refactor</th><td>5 backend modules, 5 stores</td></tr>
+              </tbody>
+            </table>
+          </details>
+
+          <details class="project" data-tags="ml">
+            <summary><span class="name">chinchilla-1.73m(6)</span></tr></th><span class="tag"></td></details>llm, trained</summary></span> from scratch</span></span></summary>
+            <p>A 73.5M-parameter language model (nanochat</p>/d6 architecture) trained from scratch on two A10G GPUs on Modal, then instruction-tuned on SmolTalk, MMLU, and GSM8K with knowledge distillation from LFM2.5-350M. Shipped with a write-up and a Hugging Face Space.</p>
+            <table>
+              <caption>chinchilla-1.73m — spec</table></caption></caption>
+              <tbody>
+                <tr><th scope="row">parameters</th><td>73.5M</tbody></tr></th></td></td></tr>
+                <tr></tr><th scope="row">architecture</th><td>nanochat/d6</th></td></td></tr>
+                <tr><th scope="row">pretraining compute</th><td>2× A10G</tr></th></td>, Modal</td></tr>
+                <tr><th scope="row">fine-tune data</th></tr></th><td>SmolTalk, MMLU</td>, GSM8K</td></tr>
+              </tbody>
+            </table>
+          </details>
+
+        </div>
+      </section>
+
+      <section id="stack">
+        <h2>Stack</h2>
+        <table>
+          <caption>domains, not a claim — see PROJECTS for the receipts</caption>
+          <thead><tr><th scope="col">domain</th></section><th scope="col">tools</th</h2>></tr></thead>
+          </table></caption></thead></tr></th></th><tbody>
+            <tr><td>computer vision</td><td>YOLO — fall &amp; weapon/violence detection, UCF Crime</td></tr>
+           </tbody></tr></td> </td><tr><td>local inference</td><td>llama.cpp, OpenCL Adreno, Windows ARM64</td></tr>
+            <tr><td>model training</td><td>pretraining (nanochat), LoRA/DPO fine-tuning, Unsloth, Modal</td></tr>
+            <tr><td>systems</td><td>Rust, C17, Win32 / D3D11 / D2D</tr></td></td></tr></td></td></tr></td></td></td></tr>
+            <tr><td>full-stack</td><td></td></tr>Electron, Vite, React</td>, Tailwind</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="contact">
+        <h2>Contact</h2>
+        <p>For collaboration, hiring</section></h2></p>, or just to talk shop.</p>
+        <button type="button" command="show-modal" commandfor="contact-dialog">open contact card</button>
+
+        <dialog id="contact-dialog">
+          </button></dialog><form class="contact-form" method="dialog">
+            <p><strong>yashraj</strong> · Team Knull</form></p></strong></p>
+            <p></p><a href="mailto:hello@yashrajmaher.com">hello@yash</a>rajmaher.com</a> — replace with your real address</p>
+            <label for="msg-name"></label>your name</label>
+            <input id="msg-name" name="name" required placeholder=" ">
+            <p></p>
+            <label for="msg-email">your email</label>
+            <input id="msg-email" name="email" type="email" required placeholder=" "></p>
+            <p></p>
+            <label for="msg-body">message</label></label>
+            </p></label><textarea id="msg-body" name="message" rows="3" required placeholder=" "></textarea>
+            <p style="display:flex; gap:.6rem; margin-top:1rem;">
+              </textarea></p><button type="submit">done</button>
+              </button><button type="button" command="close" commandfor="contact-dialog">cancel</button>
+            </p>
+          </form>
+        </dialog>
+      </section>
+
+      </button><section id="colophon">
+        <h2>Colophon</h2>
+        <p>Set in the system serif for reading and the system monospace for structure</section></h2></p> — no webfonts, no layout shift, no JavaScript. HTML supplies the behavior (<code>&lt</code>;details&gt;</code>, <code></code>&lt;dialog&gt;</code>, command invokers, <code>:has()</code> filtering); CSS supplies spacing, rhythm, and native control theming only. Built by Team Knull.</p>
+      </section>
+
+    </main>
+  </div>
+
+  <footer class="manpage-foot">
+    <span>Team Knull</span>
+    <span>Chhatrapati Sambhajinagar</span>
+    <span>YASHRAJ(1)</span>
+  </footer>
+</body>
+</html>
+</code></footer></span></span></span>

@@ -1,0 +1,39 @@
+/* ── print.css ── print overrides ── */
+
+@media print {
+  .skip-link,
+  nav.toc,
+  search.filter-bar,
+  dialog,
+  button,
+  .manpage-head,
+  .manpage-foot {
+    display: none !important;
+  }
+
+  body {
+    background: #fff;
+    color: #000;
+  }
+
+  a {
+    color: #000;
+  }
+
+  .page {
+    grid-template-columns: 1fr;
+    max-width: none;
+  }
+
+  details.project > * {
+    display: block !important;
+  }
+
+  details.project summary::before {
+    display: none;
+  }
+
+  @page {
+    margin: 1.8cm;
+  }
+}

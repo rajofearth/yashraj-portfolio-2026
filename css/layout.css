@@ -1,0 +1,99 @@
+/* ── layout.css ── page grid, header/footer, nav, sections, headings ── */
+
+/* manpage head / foot */
+.manpage-head,
+.manpage-foot {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--muted);
+  padding: 0.9rem 1.25rem;
+  border-bottom: 1px solid var(--line);
+  flex-wrap: wrap;
+}
+
+.manpage-foot {
+  border-bottom: none;
+  border-top: 1px solid var(--line);
+  margin-top: 3rem;
+}
+
+/* page grid */
+.page {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 1rem;
+}
+
+@media (min-width: 900px) {
+  .page {
+    grid-template-columns: 200px minmax(0, 680px);
+    align-items: start;
+  }
+}
+
+/* table of contents */
+nav.toc {
+  font-family: var(--mono);
+  font-size: 0.85rem;
+}
+
+@media (min-width: 900px) {
+  nav.toc {
+    position: sticky;
+    top: 1.5rem;
+  }
+}
+
+nav.toc summary {
+  cursor: pointer;
+  color: var(--muted);
+}
+
+nav.toc ol {
+  list-style: decimal;
+  padding-left: 1.2rem;
+  margin: 0.75rem 0 0;
+}
+
+nav.toc li {
+  margin: 0.35rem 0;
+}
+
+nav.toc a {
+  text-decoration: none;
+}
+
+nav.toc a:hover {
+  text-decoration: underline;
+}
+
+/* sections */
+section {
+  scroll-margin-top: 1.5rem;
+  margin-bottom: 2.75rem;
+}
+
+h2 {
+  font-family: var(--mono);
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin: 0 0 0.9rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid var(--line);
+}
+
+p.cmd {
+  font-family: var(--mono);
+  font-size: 0.9rem;
+  word-break: break-word;
+}
