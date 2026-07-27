@@ -1,15 +1,24 @@
-# test-portfolio-html
+# yashraj-portfolio-2026
 
-To install dependencies:
+A minimal, fast, no-build portfolio site — plain HTML, CSS, and a little JS.
+
+This is the next version of [my old portfolio](https://github.com/rajofearth/yashraj-portfolio). Same content, stripped down. No frameworks, no bundler, no bloat. Just the work.
+
+## stack
+
+- Semantic HTML
+- CSS custom properties, light/dark mode
+- Vanilla JS for rendering project data
+
+## run
 
 ```bash
 bun install
+bun run dev
 ```
 
-To run:
+then open `localhost:3000`.
 
-```bash
-bun run 
-```
+## license
 
-This project was created using `bun init` in bun v1.3.14. [Bun](https://bun.com) is a fast all-in-one JavaScript runtime.
+MIT

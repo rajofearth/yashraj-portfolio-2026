@@ -1,7 +1,7 @@
 {
-  "name": "yashraj-portfolio",
+  "name": "yashraj-portfolio-2026",
   "version": "1.0.0",
-  "description": "Yashraj — CS/IT student and AI/ML practitioner. Team Knull. A portfolio built as raw HTML.",
+  "description": "Yashraj — CS/IT student, AI/ML practitioner, full-stack and systems developer.",
   "type": "module",
   "scripts": {
     "dev": "bunx serve . -l 3000",
