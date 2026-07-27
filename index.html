@@ -14,7 +14,7 @@
 <body>
 <div class="page">
   <nav class="toc" aria-label="table of contents">
-    <details>
+    <details id="contents-menu">
       <summary>contents</summary>
       <ol>
         <li><a href="#name">name</a></li>
@@ -351,6 +351,18 @@
         }
       });
     }
+  })();
+
+  // Keep the contents expanded on desktop without forcing that layout on
+  // smaller screens, where the menu is more useful as a disclosure.
+  (function(){
+    var contents = document.getElementById('contents-menu');
+    if (!contents) return;
+    var desktop = window.matchMedia('(min-width: 900px)');
+
+    function syncContents(){ contents.open = desktop.matches; }
+    syncContents();
+    desktop.addEventListener('change', syncContents);
   })();
 </script>
 </body>

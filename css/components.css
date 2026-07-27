@@ -81,7 +81,7 @@ details.project summary {
   list-style: none;
   cursor: pointer;
   display: grid;
-  grid-template-columns: 12rem 1fr auto;
+  grid-template-columns: 12rem 12rem 1fr;
   column-gap: 1rem;
   align-items: baseline;
 }
@@ -276,7 +276,8 @@ meter {
 /* ── dialog ── */
 
 dialog {
-  position: relative;
+  position: fixed;
+  margin: auto;
   overflow: hidden;
   border: 1px solid var(--line);
   border-radius: 2px;
