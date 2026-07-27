@@ -11,7 +11,6 @@ window.portfolioData = {
       { label: 'huggingface', href: 'https://huggingface.co/rajofearth' },
       { label: 'x', href: 'https://x.com/yashrajmaher' },
       { label: 'linkedin', href: 'https://linkedin.com/in/yashrajmaher' },
-      { label: 'instagram', href: 'https://instagram.com/yashraj.maher' }
     ]
   },
   projects: [
