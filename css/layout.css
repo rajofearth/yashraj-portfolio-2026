@@ -89,23 +89,22 @@ h2 {
   border-bottom: 1px solid var(--line);
 }
 
-/* --- synopsis, as a clean flag/value grid instead of one wrapped line --- */
-dl.synopsis-grid {
-  display: grid;
-  grid-template-columns: max-content 1fr;
-  column-gap: 1.2rem;
-  row-gap: 0.5rem;
-  margin: 0;
+/* --- social links beneath the introduction --- */
+.social-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+  margin: -0.55rem 0 0;
   font-family: var(--mono);
-  font-size: 0.9rem;
+  font-size: 0.85rem;
 }
 
-dl.synopsis-grid dt {
-  color: var(--muted);
+.social-links a {
+  text-decoration: none;
 }
 
-dl.synopsis-grid dd {
-  margin: 0;
+.social-links a:hover {
+  text-decoration: underline;
 }
 
 /* --- search: icon morphs into the input itself --- */
