@@ -1,24 +1,9 @@
-# yashraj-portfolio-2026
+yashraj-portfolio-2026
 
-A minimal, fast, no-build portfolio site — plain HTML, CSS, and a little JS.
+A minimal, fast, no-build portfolio site, just plain HTML, CSS, and a little JS.
 
-This is the next version of [my old portfolio](https://github.com/rajofearth/yashraj-portfolio). Same content, stripped down. No frameworks, no bundler, no bloat. Just the work.
+This is the next version of [my 2025 portfolio](https://github.com/rajofearth/yashrajmaher), which was the updated version of [my 2024 portfolio](https://github.com/rajofearth/rajofearth.github.io). Same content, stripped down. No frameworks, no bundler, no bloat, just the work.
 
-## stack
+The stack is pretty straightforward, semantic HTML, CSS custom properties with light/dark mode, and vanilla JS for rendering project data.
 
-- Semantic HTML
-- CSS custom properties, light/dark mode
-- Vanilla JS for rendering project data
-
-## run
-
-```bash
-bun install
-bun run dev
-```
-
-then open `localhost:3000`.
-
-## license
-
-MIT
+Licensed under [MIT](LICENSE).
